@@ -1,0 +1,28 @@
+C:\antony\sin\demo\src\main\java\com\ams\demo\DemoApplication.java:3: error: package com.ams.assettrackingsystem.model does not exist
+import com.ams.assettrackingsystem.model.User;
+                                        ^
+C:\antony\sin\demo\src\main\java\com\ams\demo\DemoApplication.java:4: error: package com.ams.assettrackingsystem.repository does not exist
+import com.ams.assettrackingsystem.repository.UserRepository;
+                                             ^
+C:\antony\sin\demo\src\main\java\com\ams\demo\DemoApplication.java:19: error: cannot find symbol
+	public CommandLineRunner demoData(UserRepository userRepository, PasswordEncoder passwordEncoder) {
+	                                  ^
+  symbol:   class UserRepository
+  location: class DemoApplication
+3 errors
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  C:\antony\sin\demo\src\main\java\com\ams\demo\DemoApplication.java:3: error: package com.ams.assettrackingsystem.model does not exist
+  import com.ams.assettrackingsystem.model.User;
+                                          ^
+  3 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+BUILD FAILED in 15s
